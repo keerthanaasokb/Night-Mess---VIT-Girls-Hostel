@@ -1,8 +1,8 @@
 # 🌙 Night Mess – VIT Girls' Hostel
 
 ## Project Information
-Developed by: Keerthana Asok
-Register Number: 26BCE0971
+**Developed by:** Keerthana Asok<br>
+**Register Number:** 26BCE0971
 
 ## 1. Project Overview
 Night Mess is a student-built website designed for students living in the VIT girls' hostel. It helps students check the food menu, view estimated queue times, place orders, and track their order status.
